@@ -1,20 +1,20 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+import React from 'react'
+import {Text, View} from 'react-native';
+import { HomeMundoScreen } from './src/screens/HomeMundoScreen';
+import { ContadorScreen } from './src/screens/ContadorScreen';
+import { SafeAreaView } from 'react-native-safe-area-context';
+import { BoxObjectModelScreen } from './src/screens/BoxObjectModelScreen';
 
-export default function App() {
-  return (
-    <View style={styles.container}>
-      <Text>Open up App.tsx to start working on your app!</Text>
-      <StatusBar style="auto" />
-    </View>
-  );
+
+export const App = () => {
+  return(
+    <SafeAreaView>
+    {/* <HomeMundoScreen/> */}
+    {/* <ContadorScreen/> */}
+    <BoxObjectModelScreen/>
+    </SafeAreaView>
+    
+  )
 }
 
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-});
+export default App;
